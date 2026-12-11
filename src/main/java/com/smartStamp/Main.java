@@ -20,6 +20,10 @@ public class Main implements QuarkusApplication{
         System.out.println("[Main] Funciono");
         var obj =generarCodigo.crearCodigo("adb");
         System.out.println(obj.toString());
+
+ System.out.println(obj.toString());
+
+
         return 0;
     }
 
